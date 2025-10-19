@@ -1,0 +1,9 @@
+[package]
+name = "journal"
+edition = "2024.alpha"
+
+
+
+
+[addresses]
+journal = "0x0"
